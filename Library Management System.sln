@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Library Management System", "Library Management System.vcxproj", "{324B2F60-D5A5-486F-BC67-9723B0ABBD43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{324B2F60-D5A5-486F-BC67-9723B0ABBD43}.Debug|x64.ActiveCfg = Debug|x64
+		{324B2F60-D5A5-486F-BC67-9723B0ABBD43}.Debug|x64.Build.0 = Debug|x64
+		{324B2F60-D5A5-486F-BC67-9723B0ABBD43}.Release|x64.ActiveCfg = Release|x64
+		{324B2F60-D5A5-486F-BC67-9723B0ABBD43}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {432339FA-0F9E-49FC-A103-B3ACFC538952}
+	EndGlobalSection
+EndGlobal
